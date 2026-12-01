@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+}
+.body{
+    font-family: "Open Sans", sans-serif;
+}
+.disp{
+    display: flex;
+    justify-content: space-between;
+}
+.wid{
+    max-width: 1200px;
+    margin: auto;
+}
+.alit{
+    display: flex;
+    align-items: center;
+}
+.box{
+    display: flex;
+    gap: 40px;
+    margin-left: 300px;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #222222;
+}
+header{
+    padding: 20px 0px;
+}
+.non{
+    outline: none;
+    border: none;
+}
+.btn{
+    width: 76px;
+    border-radius: 35px;
+    padding: 10px 25px;
+    background-color: #24AB70;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
