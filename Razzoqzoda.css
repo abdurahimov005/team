@@ -1,0 +1,413 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+}
+
+.sarlavha {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+}
+
+.menu p {
+    color: #555;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.tugma_menu {
+    position: absolute;
+    right: 20px;
+}
+
+.tugma_sabz {
+    background-color: #228B22;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.bakhshi_avval {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 50px;
+}
+
+.tarafi_chap {
+    flex: 1;
+    position: relative;
+}
+
+.rasmi_asosi {
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.korti_khurd {
+    position: absolute;
+    bottom: -30px;
+    right: -30px;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    gap: 15px;
+    width: 300px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.rasmi_korbar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.nomi_korbar {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.makhal {
+    font-size: 12px;
+    color: #888;
+}
+
+.reyting {
+    font-size: 12px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.matni_khurd {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.4;
+}
+
+.tarafi_rost {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.suғa {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.nomi_mehmonkhona {
+    font-size: 40px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.narkh_va_sitora {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.narkh {
+    font-size: 24px;
+}
+
+.sitoraho {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sitora {
+    color: #ff4d4f;
+    font-size: 18px;
+}
+
+.matni_kalon {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.tarafi_rost .tugma_sabz {
+    align-self: flex-end;
+}
+
+.bakhshi_duyum {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+.sarlavhai_bakhsh {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+}
+
+.unvoni_kalon {
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.matni_khokistari {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.tugma_safed {
+    background-color: transparent;
+    border: none;
+    color: #228B22;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.qatori_mehmonkhonaho {
+    display: flex;
+    gap: 30px;
+}
+
+.korti_mehmonkhona {
+    flex: 1;
+}
+
+.rasmi_mehmonkhona {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.suғai_khurd {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+.nomi_khurd {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.narkh_va_sitora_khurd {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.narkhi_khurd {
+    font-size: 14px;
+    color: #333;
+}
+
+.sitorai_khurd {
+    font-size: 14px;
+    color: #ff4d4f;
+}
+
+.bakhshi_suyum {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.tarafi_chapi_suyum {
+    flex: 1;
+}
+
+.rasmi_tarikh {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.tarafi_rosti_suyum {
+    flex: 1;
+}
+
+.bakhshi_chorum {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 50px;
+}
+
+.tarafi_chapi_chorum {
+    flex: 1;
+}
+
+.tarafi_rosti_chorum {
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.savoli_kushoda {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+}
+.sarlavhai_savol {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.javob {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.savoli_pushida {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.bakhshi_panjum {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    background-color: #24AB701A;
+    border-radius: 20px;
+}
+
+.tarafi_chapi_panjum {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.logotipi_kalon {
+    width: 80%;
+}
+
+.tarafi_rosti_panjum {
+    flex: 1;
+    padding: 40px 40px 40px 0;
+}
+
+.bakhshi_shashum {
+    max-width: 1200px;
+    margin: 80px auto;
+    position: relative;
+}
+
+.rasmi_kharita {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.korti_kharita {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.formai_kharita {
+    display: flex;
+    gap: 10px;
+}
+
+.voridkuni {
+    padding: 12px 20px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    outline: none;
+    width: 250px;
+}
+
+.poyoni {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #eee;
+}
+
+.sutuni_yakum {
+    max-width: 300px;
+}
+
+.matni_poyoni {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.shabakaho {
+    display: flex;
+    gap: 15px;
+}
+
+.shabakaho img {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.sutuni_duyum h4, .sutuni_suyum h4, .sutuni_chorum h4 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.sutuni_duyum p, .sutuni_suyum p, .sutuni_chorum p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
